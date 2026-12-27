@@ -1,12 +1,14 @@
 # Object recognition
 
-I used a pretrained Vision Transformer to recognise objects in Caltech-256 images.
+I classified objects across 256 categories in Caltech-256 with 95.72% validation accuracy using a pretrained Vision Transformer.
 
 [View the project on my website](https://www.kshitijdesai.com/projects/kaggle-hackathons)
 
-## How it works
+## Approach
 
-The transformer extracts features from each image. I trained a linear classifier on those features to predict the object category.
+I held out 5% of the labelled images for validation. I froze the Vision Transformer (ViT-H/14) and extracted 1,280 features per image. Computing these features once let me train a linear classifier for 10 epochs without running each image through the transformer again.
+
+I used the same feature extraction step to generate predictions for 9,177 unlabelled competition images.
 
 ## Run on Kaggle
 
