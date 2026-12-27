@@ -1,6 +1,6 @@
 # Object recognition
 
-I classified objects across 256 categories in Caltech-256 with 95.72% validation accuracy using a pretrained Vision Transformer.
+I trained a classifier on features from a pretrained Vision Transformer to recognise 256 object categories with 95.72% validation accuracy.
 
 [View the project on my website](https://www.kshitijdesai.com/projects/kaggle-hackathons)
 
